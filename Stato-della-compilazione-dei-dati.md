@@ -36,14 +36,14 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | v28 | [Com’è Ni No Kuni II: Il Destino di un Regno](https://db.euscitojoypad.it/backoffice/episodio/81/change/) | <ul><li>- [ ] </li></ul> |  |
 | v29 | [Un multiplayer da divano per autarchici](https://db.euscitojoypad.it/backoffice/episodio/82/change/) | <ul><li>- [ ] </li></ul> |  |
 | v30 | [TowerFall Ascension è ancora un gran gioco](https://db.euscitojoypad.it/backoffice/episodio/83/change/) | <ul><li>- [ ] </li></ul> |  |
-| 1 | [Il primo episodio del podcast di Joypad](https://db.euscitojoypad.it/backoffice/episodio/1/change/) | <ul><li>- [ ] </li></ul> |  |
-| 2 | [quello con i TGA e i migliori giochi dell’anno](https://db.euscitojoypad.it/backoffice/episodio/5/change/) | <ul><li>- [ ] </li></ul> |  |
-| 3 | [quello con i giochi del decennio](https://db.euscitojoypad.it/backoffice/episodio/6/change/) | <ul><li>- [ ] </li></ul> |  |
-| 4 | [i giochi che non arrivano e il tempo che passa](https://db.euscitojoypad.it/backoffice/episodio/7/change/) | <ul><li>- [ ] </li></ul> |  |
-| 5 | [quello con Stadia, Apple Arcade e GeForce Now](https://db.euscitojoypad.it/backoffice/episodio/8/change/) | <ul><li>- [ ] </li></ul> |  |
+| 1 | [Il primo episodio del podcast di Joypad](https://db.euscitojoypad.it/backoffice/episodio/1/change/) | <ul><li>- [x] </li></ul> |  |
+| 2 | [quello con i TGA e i migliori giochi dell’anno](https://db.euscitojoypad.it/backoffice/episodio/5/change/) | <ul><li>- [x] </li></ul> |  |
+| 3 | [quello con i giochi del decennio](https://db.euscitojoypad.it/backoffice/episodio/6/change/) | <ul><li>- [x] </li></ul> |  |
+| 4 | [i giochi che non arrivano e il tempo che passa](https://db.euscitojoypad.it/backoffice/episodio/7/change/) | <ul><li>- [x] </li></ul> |  |
+| 5 | [quello con Stadia, Apple Arcade e GeForce Now](https://db.euscitojoypad.it/backoffice/episodio/8/change/) | <ul><li>- [x] </li></ul> |  |
 | 6 | [quello con i giochi di virus mortali, per esorcizzare](https://db.euscitojoypad.it/backoffice/episodio/9/change/) | <ul><li>- [ ] </li></ul> |  |
-| 7 | [quello dove torna a uscire qualcosa](https://db.euscitojoypad.it/backoffice/episodio/10/change/) | <ul><li>- [ ] </li></ul> |  |
-| 8 | [quello con i giochi contro l’ansia](https://db.euscitojoypad.it/backoffice/episodio/13/change/) | <ul><li>- [ ] </li></ul> |  |
+| 7 | [quello dove torna a uscire qualcosa](https://db.euscitojoypad.it/backoffice/episodio/10/change/) | <ul><li>- [x] </li></ul> |  |
+| 8 | [quello con i giochi contro l’ansia](https://db.euscitojoypad.it/backoffice/episodio/13/change/) | <ul><li>- [x] </li></ul> |  |
 | 9 | [quello con Final Fantasy VII Remake e gli altri](https://db.euscitojoypad.it/backoffice/episodio/14/change/) | <ul><li>- [ ] </li></ul> |  |
 | 10 | [quello con le nuove console (o quasi)](https://db.euscitojoypad.it/backoffice/episodio/52/change/) | <ul><li>- [ ] </li></ul> |  |
 | 11 | [quello con i vichinghi](https://db.euscitojoypad.it/backoffice/episodio/15/change/) | <ul><li>- [ ] </li></ul> |  |
