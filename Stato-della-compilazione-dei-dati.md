@@ -3,7 +3,7 @@
 In questa pagina viene raccolto lo stato di avanzamento della raccolta e compilazione dei dati sulle puntate e i loro contenuti.
 
 
-| Numero | Titolo | <ul><li>- [ ] </li></ul>? | Autore |
+| Numero | Titolo | Completato? | Autore |
 | --- | ---       | ---         | ---    |
 | v1 | [Il Super Nintendo Classic Mini, per adulti](https://db.euscitojoypad.it/backoffice/episodio/53/change/) | <ul><li>- [ ] </li></ul> | pdonadeo |
 | v2-1 | [Gli sparatutto di questo inverno, provati e spiegati - parte 1](https://db.euscitojoypad.it/backoffice/episodio/54/change/) | <ul><li>- [ ] </li></ul> | pdonadeo |
