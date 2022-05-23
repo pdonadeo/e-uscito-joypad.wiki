@@ -5,37 +5,37 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 
 | Numero | Titolo | Completato? | Autore |
 | --- | ---       | ---         | ---    |
-| v1 | [Il Super Nintendo Classic Mini, per adulti](https://db.euscitojoypad.it/backoffice/episodio/53/change/) | <ul><li>- [ ] </li></ul> |  |
-| v2-1 | [Gli sparatutto di questo inverno, provati e spiegati - parte 1](https://db.euscitojoypad.it/backoffice/episodio/54/change/) | <ul><li>- [ ] </li></ul> |  |
-| v2-2 | [Gli sparatutto di questo inverno, provati e spiegati - parte 2](https://db.euscitojoypad.it/backoffice/episodio/84/change/) | <ul><li>- [ ] </li></ul> |  |
-| v3 | [Regali di Natale per gli appassionati di videogiochi](https://db.euscitojoypad.it/backoffice/episodio/55/change/) | <ul><li>- [ ] </li></ul> |  |
-| v4 | [Videogiochi da regalare ai non impallinati di videogiochi](https://db.euscitojoypad.it/backoffice/episodio/57/change/) | <ul><li>- [ ] </li></ul> |  |
-| v5 | [Il gjallarhorn, spiegato](https://db.euscitojoypad.it/backoffice/episodio/58/change/) | <ul><li>- [ ] </li></ul> |  |
-| v6 | [I 10 migliori videogiochi del 2017, scelti da Joypad](https://db.euscitojoypad.it/backoffice/episodio/59/change/) | <ul><li>- [ ] </li></ul> |  |
-| v7 | [Just Dance 2018, ballato bene](https://db.euscitojoypad.it/backoffice/episodio/60/change/) | <ul><li>- [ ] </li></ul> |  |
-| v8 | [La rivoluzione dei mondi aperti](https://db.euscitojoypad.it/backoffice/episodio/61/change/) | <ul><li>- [ ] </li></ul> |  |
-| v9 | [I giochi di società da fare con la PlayStation](https://db.euscitojoypad.it/backoffice/episodio/62/change/) | <ul><li>- [ ] </li></ul> |  |
-| v10 | [Un gioco di Holly e Benji per il cellulare](https://db.euscitojoypad.it/backoffice/episodio/63/change/) | <ul><li>- [ ] </li></ul> |  |
-| v11 | [I videogiochi fatti in Italia](https://db.euscitojoypad.it/backoffice/episodio/64/change/) | <ul><li>- [ ] </li></ul> |  |
-| v12 | [Il grande successo di PlayerUnknown’s Battlegrounds](https://db.euscitojoypad.it/backoffice/episodio/65/change/) | <ul><li>- [ ] </li></ul> |  |
-| v13 | [Se non vedete più i vostri amici, forse è per colpa di questo videogioco](https://db.euscitojoypad.it/backoffice/episodio/66/change/) | <ul><li>- [ ] </li></ul> |  |
-| v14 | [È tornato uno dei migliori videogiochi di sempre](https://db.euscitojoypad.it/backoffice/episodio/67/change/) | <ul><li>- [ ] </li></ul> |  |
-| v15 | [Tetris, al contrario](https://db.euscitojoypad.it/backoffice/episodio/68/change/) | <ul><li>- [ ] </li></ul> |  |
-| v16 | [A che punto siamo con i videogiochi in realtà virtuale?](https://db.euscitojoypad.it/backoffice/episodio/69/change/) | <ul><li>- [ ] </li></ul> |  |
-| v17 | [Per giocare ad Arms basta l’istinto](https://db.euscitojoypad.it/backoffice/episodio/70/change/) | <ul><li>- [ ] </li></ul> |  |
-| v18 | [Dragon Ball FighterZ è un bel picchiaduro](https://db.euscitojoypad.it/backoffice/episodio/71/change/) | <ul><li>- [ ] </li></ul> |  |
-| v19 | [Broforce è un videogioco per chi ama gli anni Ottanta](https://db.euscitojoypad.it/backoffice/episodio/72/change/) | <ul><li>- [ ] </li></ul> |  |
-| v20 | [“Push Me Pull You” è perfetto per chi non è abituato ai videogiochi](https://db.euscitojoypad.it/backoffice/episodio/73/change/) | <ul><li>- [ ] </li></ul> |  |
-| v21 | [“Overcooked” rende divertente anche lavare i piatti](https://db.euscitojoypad.it/backoffice/episodio/74/change/) | <ul><li>- [ ] </li></ul> |  |
-| v22 | [“Sportsfriends” sono quattro videogiochi di sport, inventati](https://db.euscitojoypad.it/backoffice/episodio/75/change/) | <ul><li>- [ ] </li></ul> |  |
-| v23 | [Abbiamo giocato in anticipo Liverpool-Roma su PES2018](https://db.euscitojoypad.it/backoffice/episodio/76/change/) | <ul><li>- [ ] </li></ul> |  |
-| v24 | [Sappiamo già come finisce Real Madrid-Bayern Monac](https://db.euscitojoypad.it/backoffice/episodio/77/change/) | <ul><li>- [ ] </li></ul> |  |
-| v25 | [La Roma prova la rimonta, a PES](https://db.euscitojoypad.it/backoffice/episodio/78/change/) | <ul><li>- [ ] </li></ul> |  |
-| v26 | [Com’è giocare a God of War](https://db.euscitojoypad.it/backoffice/episodio/79/change/) | <ul><li>- [ ] </li></ul> |  |
-| v27 | [Una storia americana di fanatismo religioso, in un videogioco](https://db.euscitojoypad.it/backoffice/episodio/80/change/) | <ul><li>- [ ] </li></ul> |  |
-| v28 | [Com’è Ni No Kuni II: Il Destino di un Regno](https://db.euscitojoypad.it/backoffice/episodio/81/change/) | <ul><li>- [ ] </li></ul> |  |
-| v29 | [Un multiplayer da divano per autarchici](https://db.euscitojoypad.it/backoffice/episodio/82/change/) | <ul><li>- [ ] </li></ul> |  |
-| v30 | [TowerFall Ascension è ancora un gran gioco](https://db.euscitojoypad.it/backoffice/episodio/83/change/) | <ul><li>- [ ] </li></ul> |  |
+| v1 | [Il Super Nintendo Classic Mini, per adulti](https://db.euscitojoypad.it/backoffice/episodio/53/change/) | <ul><li>- [x] </li></ul> |  |
+| v2-1 | [Gli sparatutto di questo inverno, provati e spiegati - parte 1](https://db.euscitojoypad.it/backoffice/episodio/54/change/) | <ul><li>- [x] </li></ul> |  |
+| v2-2 | [Gli sparatutto di questo inverno, provati e spiegati - parte 2](https://db.euscitojoypad.it/backoffice/episodio/84/change/) | <ul><li>- [x] </li></ul> |  |
+| v3 | [Regali di Natale per gli appassionati di videogiochi](https://db.euscitojoypad.it/backoffice/episodio/55/change/) | <ul><li>- [x] </li></ul> |  |
+| v4 | [Videogiochi da regalare ai non impallinati di videogiochi](https://db.euscitojoypad.it/backoffice/episodio/57/change/) | <ul><li>- [x] </li></ul> |  |
+| v5 | [Il gjallarhorn, spiegato](https://db.euscitojoypad.it/backoffice/episodio/58/change/) | <ul><li>- [x] </li></ul> |  |
+| v6 | [I 10 migliori videogiochi del 2017, scelti da Joypad](https://db.euscitojoypad.it/backoffice/episodio/59/change/) | <ul><li>- [x] </li></ul> |  |
+| v7 | [Just Dance 2018, ballato bene](https://db.euscitojoypad.it/backoffice/episodio/60/change/) | <ul><li>- [x] </li></ul> |  |
+| v8 | [La rivoluzione dei mondi aperti](https://db.euscitojoypad.it/backoffice/episodio/61/change/) | <ul><li>- [x] </li></ul> |  |
+| v9 | [I giochi di società da fare con la PlayStation](https://db.euscitojoypad.it/backoffice/episodio/62/change/) | <ul><li>- [x] </li></ul> |  |
+| v10 | [Un gioco di Holly e Benji per il cellulare](https://db.euscitojoypad.it/backoffice/episodio/63/change/) | <ul><li>- [x] </li></ul> |  |
+| v11 | [I videogiochi fatti in Italia](https://db.euscitojoypad.it/backoffice/episodio/64/change/) | <ul><li>- [x] </li></ul> |  |
+| v12 | [Il grande successo di PlayerUnknown’s Battlegrounds](https://db.euscitojoypad.it/backoffice/episodio/65/change/) | <ul><li>- [x] </li></ul> |  |
+| v13 | [Se non vedete più i vostri amici, forse è per colpa di questo videogioco](https://db.euscitojoypad.it/backoffice/episodio/66/change/) | <ul><li>- [x] </li></ul> |  |
+| v14 | [È tornato uno dei migliori videogiochi di sempre](https://db.euscitojoypad.it/backoffice/episodio/67/change/) | <ul><li>- [x] </li></ul> |  |
+| v15 | [Tetris, al contrario](https://db.euscitojoypad.it/backoffice/episodio/68/change/) | <ul><li>- [x] </li></ul> |  |
+| v16 | [A che punto siamo con i videogiochi in realtà virtuale?](https://db.euscitojoypad.it/backoffice/episodio/69/change/) | <ul><li>- [x] </li></ul> |  |
+| v17 | [Per giocare ad Arms basta l’istinto](https://db.euscitojoypad.it/backoffice/episodio/70/change/) | <ul><li>- [x] </li></ul> |  |
+| v18 | [Dragon Ball FighterZ è un bel picchiaduro](https://db.euscitojoypad.it/backoffice/episodio/71/change/) | <ul><li>- [x] </li></ul> |  |
+| v19 | [Broforce è un videogioco per chi ama gli anni Ottanta](https://db.euscitojoypad.it/backoffice/episodio/72/change/) | <ul><li>- [x] </li></ul> |  |
+| v20 | [“Push Me Pull You” è perfetto per chi non è abituato ai videogiochi](https://db.euscitojoypad.it/backoffice/episodio/73/change/) | <ul><li>- [x] </li></ul> |  |
+| v21 | [“Overcooked” rende divertente anche lavare i piatti](https://db.euscitojoypad.it/backoffice/episodio/74/change/) | <ul><li>- [x] </li></ul> |  |
+| v22 | [“Sportsfriends” sono quattro videogiochi di sport, inventati](https://db.euscitojoypad.it/backoffice/episodio/75/change/) | <ul><li>- [x] </li></ul> |  |
+| v23 | [Abbiamo giocato in anticipo Liverpool-Roma su PES2018](https://db.euscitojoypad.it/backoffice/episodio/76/change/) | <ul><li>- [x] </li></ul> |  |
+| v24 | [Sappiamo già come finisce Real Madrid-Bayern Monac](https://db.euscitojoypad.it/backoffice/episodio/77/change/) | <ul><li>- [x] </li></ul> |  |
+| v25 | [La Roma prova la rimonta, a PES](https://db.euscitojoypad.it/backoffice/episodio/78/change/) | <ul><li>- [x] </li></ul> |  |
+| v26 | [Com’è giocare a God of War](https://db.euscitojoypad.it/backoffice/episodio/79/change/) | <ul><li>- [x] </li></ul> |  |
+| v27 | [Una storia americana di fanatismo religioso, in un videogioco](https://db.euscitojoypad.it/backoffice/episodio/80/change/) | <ul><li>- [x] </li></ul> |  |
+| v28 | [Com’è Ni No Kuni II: Il Destino di un Regno](https://db.euscitojoypad.it/backoffice/episodio/81/change/) | <ul><li>- [x] </li></ul> |  |
+| v29 | [Un multiplayer da divano per autarchici](https://db.euscitojoypad.it/backoffice/episodio/82/change/) | <ul><li>- [x] </li></ul> |  |
+| v30 | [TowerFall Ascension è ancora un gran gioco](https://db.euscitojoypad.it/backoffice/episodio/83/change/) | <ul><li>- [x] </li></ul> |  |
 | 1 | [Il primo episodio del podcast di Joypad](https://db.euscitojoypad.it/backoffice/episodio/1/change/) | <ul><li>- [x] </li></ul> |  |
 | 2 | [quello con i TGA e i migliori giochi dell’anno](https://db.euscitojoypad.it/backoffice/episodio/5/change/) | <ul><li>- [x] </li></ul> |  |
 | 3 | [quello con i giochi del decennio](https://db.euscitojoypad.it/backoffice/episodio/6/change/) | <ul><li>- [x] </li></ul> |  |
