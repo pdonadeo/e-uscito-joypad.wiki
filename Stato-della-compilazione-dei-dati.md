@@ -46,7 +46,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 8 | [quello con i giochi contro l’ansia](https://db.euscitojoypad.it/backoffice/episodio/13/change/) | <ul><li>- [x] </li></ul> |
 | 9 | [quello con Final Fantasy VII Remake e gli altri](https://db.euscitojoypad.it/backoffice/episodio/14/change/) | <ul><li>- [x] </li></ul> |
 | 10 | [quello con le nuove console (o quasi)](https://db.euscitojoypad.it/backoffice/episodio/52/change/) | <ul><li>- [x] </li></ul> |
-| 11 | [quello con i vichinghi](https://db.euscitojoypad.it/backoffice/episodio/15/change/) | <ul><li>- [ ] </li></ul> |
+| 11 | [quello con i vichinghi](https://db.euscitojoypad.it/backoffice/episodio/15/change/) | <ul><li>- [x] </li></ul> |
 | 12 | [chiedere soldi per cose che non si sanno fare](https://db.euscitojoypad.it/backoffice/episodio/16/change/) | <ul><li>- [ ] </li></ul> |
 | 13-1 | [quello con la PlayStation 5](https://db.euscitojoypad.it/backoffice/episodio/2/change/) | <ul><li>- [ ] </li></ul> |
 | 13-2 | [quello con la PlayStation 5](https://db.euscitojoypad.it/backoffice/episodio/11/change/) | <ul><li>- [ ] </li></ul> |
