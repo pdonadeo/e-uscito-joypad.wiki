@@ -49,7 +49,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 11 | [quello con i vichinghi](https://db.euscitojoypad.it/backoffice/episodio/15/change/) | <ul><li>- [x] </li></ul> |
 | 12 | [chiedere soldi per cose che non si sanno fare](https://db.euscitojoypad.it/backoffice/episodio/16/change/) | <ul><li>- [x] </li></ul> |
 | 13-1 | [quello con la PlayStation 5](https://db.euscitojoypad.it/backoffice/episodio/2/change/) | <ul><li>- [x] </li></ul> |
-| 13-2 | [quello con la PlayStation 5](https://db.euscitojoypad.it/backoffice/episodio/11/change/) | <ul><li>- [ ] </li></ul> |
+| 13-2 | [quello con la PlayStation 5](https://db.euscitojoypad.it/backoffice/episodio/11/change/) | <ul><li>- [x] </li></ul> |
 | 14 | [quello con il gioco di questa generazione](https://db.euscitojoypad.it/backoffice/episodio/17/change/) | <ul><li>- [ ] </li></ul> |
 | 15 | [quello per chi ha finito The Last of Us Parte 2](https://db.euscitojoypad.it/backoffice/episodio/19/change/) | <ul><li>- [ ] </li></ul> |
 | 16 | [quello dove Apple e Epic Games litigano](https://db.euscitojoypad.it/backoffice/episodio/21/change/) | <ul><li>- [ ] </li></ul> |
