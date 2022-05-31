@@ -87,4 +87,4 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 46 | [Quello con la guerra, Gran Turismo 7 e i dieci anni di Journey](https://db.euscitojoypad.it/backoffice/episodio/43/change/) | <ul><li>- [x] </li></ul> |
 | 47 | [Quello con Elden Ring, il nuovo Monkey Island e il PlayStation Plus Extra Premium toppissimo](https://db.euscitojoypad.it/backoffice/episodio/42/change/) | <ul><li>- [x] </li></ul> |
 | 48 | [Quello con la console a manovella e il deserto intorno](https://db.euscitojoypad.it/backoffice/episodio/41/change/) | <ul><li>- [x] </li></ul> |
-| 49 | [Quella tutto Twitch e grandi strategie](https://db.euscitojoypad.it/backoffice/episodio/85/change/) | <ul><li>- [ ] </li></ul> |
+| 49 | [Quella tutto Twitch e grandi strategie](https://db.euscitojoypad.it/backoffice/episodio/85/change/) | <ul><li>- [x] </li></ul> |
