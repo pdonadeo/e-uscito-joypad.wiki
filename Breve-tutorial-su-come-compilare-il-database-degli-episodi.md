@@ -33,7 +33,7 @@ Vai nel [retrobottega](https://db.euscitojoypad.it/), prendi un episodio, ed apr
 
 5. Ora devi aggiungere le informazioni di contesto:<br /> ![screenshot_2022-06-06T11 15 36](https://user-images.githubusercontent.com/242049/172138940-c54c5f17-8589-4674-a502-332f54aa8fa8.png)<br /> ovvero: l'istante in cui è stato citato (ora:minuti:secondi)<br /> ![screenshot_2022-06-06T11 18 04](https://user-images.githubusercontent.com/242049/172138947-a7fafe57-1b6b-4e9f-869c-00de0a9479bb.png)<br /> chi ne ha parlato, anche "tutti" se non c'è uno speaker "principale":<br /> ![screenshot_2022-06-06T11 18 48](https://user-images.githubusercontent.com/242049/172138956-8864dae0-00e7-4632-aa5a-62dc51bffd92.png)<br /> ed infine la "tipologia" del discorso:<br /> ![screenshot_2022-06-06T11 19 18](https://user-images.githubusercontent.com/242049/172138963-c58d2e65-104c-43bd-b91b-0877febb5777.png)
 
-6. Se per qualsiasi motivo (esempi: mancanza di tempo, oppure astio nei confronti di Bordone) non riesci a concludere l'episodio a cui stai lavorando lascialo scritto nelle note. In questo modo il prossimo che lo dovesse iniziare vedrebbe la tua nota "in lavorazione" e ne potrebbe iniziare un altro.
+6. Se per qualsiasi motivo (esempi: mancanza di tempo oppure astio nei confronti di Bordone) non riesci a concludere l'episodio a cui stai lavorando lascialo scritto nelle note. In questo modo il prossimo che lo dovesse iniziare vedrebbe la tua nota "in lavorazione" e ne potrebbe iniziare un altro.
 
 
 ## 4. Comunicazione dell'avanzamento
