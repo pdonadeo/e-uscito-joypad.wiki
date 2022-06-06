@@ -52,7 +52,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 13-2 | [quello con la PlayStation 5](https://db.euscitojoypad.it/backoffice/episodio/11/change/) | <ul><li>- [x] </li></ul> |
 | 14 | [quello con il gioco di questa generazione](https://db.euscitojoypad.it/backoffice/episodio/17/change/) | <ul><li>- [x] </li></ul> |
 | 15 | [quello per chi ha finito The Last of Us Parte 2](https://db.euscitojoypad.it/backoffice/episodio/19/change/) | <ul><li>- [ ] </li></ul> |
-| 16 | [quello dove Apple e Epic Games litigano](https://db.euscitojoypad.it/backoffice/episodio/21/change/) | <ul><li>- [ ] </li></ul> |
+| 16 | [quello dove Apple e Epic Games litigano](https://db.euscitojoypad.it/backoffice/episodio/21/change/) | <ul><li>- [x] </li></ul> |
 | 17 | [quello con Xbox Serie S e il compleanno di Mario](https://db.euscitojoypad.it/backoffice/episodio/23/change/) | <ul><li>- [ ] </li></ul> |
 | 18 | [quello con Microsoft che compra tutto](https://db.euscitojoypad.it/backoffice/episodio/25/change/) | <ul><li>- [ ] </li></ul> |
 | 19 | [quello con i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/27/change/) | <ul><li>- [ ] </li></ul> |
