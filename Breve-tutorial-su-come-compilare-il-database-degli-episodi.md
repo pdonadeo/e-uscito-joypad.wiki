@@ -3,10 +3,10 @@
 Questo tutorial non vuole essere esaustivo, piuttosto fungere da breve introduzione sulla compilazione del database per quel che concerne gli episodi di Joypad ed i giochi associati a ciascun episodio.
 
 # Indice
-1. [Decidere quale episodio compilare](https://github.com/pdonadeo/e-uscito-joypad/wiki/_new#1-decidere-quale-episodio-compilare)
-2. [Accesso alla scheda dell'episodio](https://github.com/pdonadeo/e-uscito-joypad/wiki/_new#2-accesso-alla-scheda-dellepisodio)
-3. [Prendere nota dei giochi e riportarli](https://github.com/pdonadeo/e-uscito-joypad/wiki/_new#3-prendere-nota-dei-giochi-e-riportarli)
-4. [Comunicazione dell'avanzamento](https://github.com/pdonadeo/e-uscito-joypad/wiki/_new#4-comunicazione-dellavanzamento)
+1. [Decidere quale episodio compilare](https://github.com/pdonadeo/e-uscito-joypad/wiki/Breve-tutorial-su-come-compilare-il-database-degli-episodi#1-decidere-quale-episodio-compilare)
+2. [Accesso alla scheda dell'episodio](https://github.com/pdonadeo/e-uscito-joypad/wiki/Breve-tutorial-su-come-compilare-il-database-degli-episodi#2-accesso-alla-scheda-dellepisodio)
+3. [Prendere nota dei giochi e riportarli](https://github.com/pdonadeo/e-uscito-joypad/wiki/Breve-tutorial-su-come-compilare-il-database-degli-episodi#3-prendere-nota-dei-giochi-e-riportarli)
+4. [Comunicazione dell'avanzamento](https://github.com/pdonadeo/e-uscito-joypad/wiki/Breve-tutorial-su-come-compilare-il-database-degli-episodi#4-comunicazione-dellavanzamento)
 
 
 # Tutorial _step by step_
