@@ -83,7 +83,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 42 | [Quello con il pc da gaming](https://db.euscitojoypad.it/backoffice/episodio/47/change/) | <ul><li>- [ ] </li></ul> |
 | 43 | [Quello con Microsoft che compra Activision Blizzard](https://db.euscitojoypad.it/backoffice/episodio/46/change/) | <ul><li>- [ ] </li></ul> |
 | 44 | [Quello (live) con Sony, Bungie, Sifu e il Nintendo Direct](https://db.euscitojoypad.it/backoffice/episodio/45/change/) | <ul><li>- [ ] </li></ul> |
-| 45 | [Quello con i giochi grossi](https://db.euscitojoypad.it/backoffice/episodio/44/change/) | <ul><li>- [ ] </li></ul> |
+| 45 | [Quello con i giochi grossi](https://db.euscitojoypad.it/backoffice/episodio/44/change/) | <ul><li>- [x] </li></ul> |
 | 46 | [Quello con la guerra, Gran Turismo 7 e i dieci anni di Journey](https://db.euscitojoypad.it/backoffice/episodio/43/change/) | <ul><li>- [x] </li></ul> |
 | 47 | [Quello con Elden Ring, il nuovo Monkey Island e il PlayStation Plus Extra Premium toppissimo](https://db.euscitojoypad.it/backoffice/episodio/42/change/) | <ul><li>- [x] </li></ul> |
 | 48 | [Quello con la console a manovella e il deserto intorno](https://db.euscitojoypad.it/backoffice/episodio/41/change/) | <ul><li>- [x] </li></ul> |
