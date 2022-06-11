@@ -79,8 +79,8 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 38 | [quello con il ritorno di Death Stranding](https://db.euscitojoypad.it/backoffice/episodio/51/change/) | <ul><li>- [ ] </li></ul> |
 | 39 | [quello con FIFA e PES (che non è più PES)](https://db.euscitojoypad.it/backoffice/episodio/50/change/) | <ul><li>- [ ] </li></ul> |
 | 40 | [Quello con i giochi di paura per Halloween](https://db.euscitojoypad.it/backoffice/episodio/49/change/) | <ul><li>- [ ] </li></ul> |
-| 41 | [Quello con Elden Ring e il compleanno di Xbox](https://db.euscitojoypad.it/backoffice/episodio/48/change/) | <ul><li>- [ ] </li></ul> |
-| 42 | [Quello con il pc da gaming](https://db.euscitojoypad.it/backoffice/episodio/47/change/) | <ul><li>- [ ] </li></ul> |
+| 41 | [Quello con Elden Ring e il compleanno di Xbox](https://db.euscitojoypad.it/backoffice/episodio/48/change/) | <ul><li>- [x] </li></ul> |
+| 42 | [Quello con il pc da gaming](https://db.euscitojoypad.it/backoffice/episodio/47/change/) | <ul><li>- [x] </li></ul> |
 | 43 | [Quello con Microsoft che compra Activision Blizzard](https://db.euscitojoypad.it/backoffice/episodio/46/change/) | <ul><li>- [x] </li></ul> |
 | 44 | [Quello (live) con Sony, Bungie, Sifu e il Nintendo Direct](https://db.euscitojoypad.it/backoffice/episodio/45/change/) | <ul><li>- [x] </li></ul> |
 | 45 | [Quello con i giochi grossi](https://db.euscitojoypad.it/backoffice/episodio/44/change/) | <ul><li>- [x] </li></ul> |
