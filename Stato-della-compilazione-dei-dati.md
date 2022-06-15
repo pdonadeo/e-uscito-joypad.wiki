@@ -54,7 +54,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 15 | [quello per chi ha finito The Last of Us Parte 2](https://db.euscitojoypad.it/backoffice/episodio/19/change/) | <ul><li>- [x] </li></ul> |
 | 16 | [quello dove Apple e Epic Games litigano](https://db.euscitojoypad.it/backoffice/episodio/21/change/) | <ul><li>- [x] </li></ul> |
 | 17 | [quello con Xbox Serie S e il compleanno di Mario](https://db.euscitojoypad.it/backoffice/episodio/23/change/) | <ul><li>- [x] </li></ul> |
-| 18 | [quello con Microsoft che compra tutto](https://db.euscitojoypad.it/backoffice/episodio/25/change/) | <ul><li>- [ ] </li></ul> |
+| 18 | [quello con Microsoft che compra tutto](https://db.euscitojoypad.it/backoffice/episodio/25/change/) | <ul><li>- [x] </li></ul> |
 | 19 | [quello con i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/27/change/) | <ul><li>- [ ] </li></ul> |
 | 20 | [quello hacker a spasso per Londra in motorino](https://db.euscitojoypad.it/backoffice/episodio/29/change/) | <ul><li>- [ ] </li></ul> |
 | 21 | [quello (finalmente) con Xbox Serie X e S](https://db.euscitojoypad.it/backoffice/episodio/30/change/) | <ul><li>- [ ] </li></ul> |
@@ -74,7 +74,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 33 | [Quello prima dell’E3](https://db.euscitojoypad.it/backoffice/episodio/22/change/) | <ul><li>- [ ] </li></ul> |
 | 34 | [Quello con l’E3 (e Xbox che fa il bullo)](https://db.euscitojoypad.it/backoffice/episodio/20/change/) | <ul><li>- [ ] </li></ul> |
 | 35 | [Quello dove si chiude la stagione e si consiglia di bere tanta acqua](https://db.euscitojoypad.it/backoffice/episodio/18/change/) | <ul><li>- [ ] </li></ul> |
-| 36 | [quello in cui si ricomincia in presenza](https://db.euscitojoypad.it/backoffice/episodio/39/change/) | <ul><li>- [ ] </li></ul> |
+| 36 | [quello in cui si ricomincia in presenza](https://db.euscitojoypad.it/backoffice/episodio/39/change/) | <ul><li>- [x] </li></ul> |
 | 37 | [quello con il Playstation Showcase](https://db.euscitojoypad.it/backoffice/episodio/40/change/) | <ul><li>- [x] </li></ul> |
 | 38 | [quello con il ritorno di Death Stranding](https://db.euscitojoypad.it/backoffice/episodio/51/change/) | <ul><li>- [x] </li></ul> |
 | 39 | [quello con FIFA e PES (che non è più PES)](https://db.euscitojoypad.it/backoffice/episodio/50/change/) | <ul><li>- [x] </li></ul> |
