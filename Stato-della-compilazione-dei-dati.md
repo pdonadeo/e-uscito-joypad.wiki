@@ -55,7 +55,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 16 | [quello dove Apple e Epic Games litigano](https://db.euscitojoypad.it/backoffice/episodio/21/change/) | <ul><li>- [x] </li></ul> |
 | 17 | [quello con Xbox Serie S e il compleanno di Mario](https://db.euscitojoypad.it/backoffice/episodio/23/change/) | <ul><li>- [x] </li></ul> |
 | 18 | [quello con Microsoft che compra tutto](https://db.euscitojoypad.it/backoffice/episodio/25/change/) | <ul><li>- [x] </li></ul> |
-| 19 | [quello con i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/27/change/) | <ul><li>- [ ] </li></ul> |
+| 19 | [quello con i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/27/change/) | <ul><li>- [x] </li></ul> |
 | 20 | [quello hacker a spasso per Londra in motorino](https://db.euscitojoypad.it/backoffice/episodio/29/change/) | <ul><li>- [ ] </li></ul> |
 | 21 | [quello (finalmente) con Xbox Serie X e S](https://db.euscitojoypad.it/backoffice/episodio/30/change/) | <ul><li>- [ ] </li></ul> |
 | 22 | [quello (finalmente) con PS5](https://db.euscitojoypad.it/backoffice/episodio/31/change/) | <ul><li>- [ ] </li></ul> |
