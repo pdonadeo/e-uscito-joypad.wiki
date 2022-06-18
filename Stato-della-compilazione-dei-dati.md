@@ -88,3 +88,4 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 47 | [Quello con Elden Ring, il nuovo Monkey Island e il PlayStation Plus Extra Premium toppissimo](https://db.euscitojoypad.it/backoffice/episodio/42/change/) | <ul><li>- [x] </li></ul> |
 | 48 | [Quello con la console a manovella e il deserto intorno](https://db.euscitojoypad.it/backoffice/episodio/41/change/) | <ul><li>- [x] </li></ul> |
 | 49 | [Quella tutto Twitch e grandi strategie](https://db.euscitojoypad.it/backoffice/episodio/85/change/) | <ul><li>- [x] </li></ul> |
+| 50 | [Quello con lo Spietato Torneo Infernale](https://db.euscitojoypad.it/backoffice/episodio/86/change/) | <ul><li>- [x] </li></ul> |
