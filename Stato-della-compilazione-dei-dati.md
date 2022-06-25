@@ -71,7 +71,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 31 | [Quello con Resident Evil Village e i giochi di spavento](https://db.euscitojoypad.it/backoffice/episodio/26/change/) | <ul><li>- [ ] </li></ul> |
 | 32 | [Quello con Deathloop e gli E3 dei sogni infranti](https://db.euscitojoypad.it/backoffice/episodio/24/change/) | <ul><li>- [ ] </li></ul> |
 | 33 | [Quello prima dell’E3](https://db.euscitojoypad.it/backoffice/episodio/22/change/) | <ul><li>- [ ] </li></ul> |
-| 34 | [Quello con l’E3 (e Xbox che fa il bullo)](https://db.euscitojoypad.it/backoffice/episodio/20/change/) | <ul><li>- [ ] </li></ul> |
+| 34 | [Quello con l’E3 (e Xbox che fa il bullo)](https://db.euscitojoypad.it/backoffice/episodio/20/change/) | <ul><li>- [x] </li></ul> |
 | 35 | [Quello dove si chiude la stagione e si consiglia di bere tanta acqua](https://db.euscitojoypad.it/backoffice/episodio/18/change/) | <ul><li>- [x] </li></ul> |
 | 36 | [quello in cui si ricomincia in presenza](https://db.euscitojoypad.it/backoffice/episodio/39/change/) | <ul><li>- [x] </li></ul> |
 | 37 | [quello con il Playstation Showcase](https://db.euscitojoypad.it/backoffice/episodio/40/change/) | <ul><li>- [x] </li></ul> |
