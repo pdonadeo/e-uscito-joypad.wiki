@@ -62,7 +62,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 23 | [quello con l’altra nuova generazione](https://db.euscitojoypad.it/backoffice/episodio/32/change/) | <ul><li>- [x] </li></ul> |
 | speciale | [quello con Nintendo e i grandi giocattolai](https://db.euscitojoypad.it/backoffice/episodio/12/change/) | <ul><li>- [x] </li></ul> |
 | 24 | [quello con Cyberpunk 2077 e i TGA](https://db.euscitojoypad.it/backoffice/episodio/33/change/) | <ul><li>- [x] </li></ul> |
-| 25 | [quello con la classifica insindacabile del 2020](https://db.euscitojoypad.it/backoffice/episodio/34/change/) | <ul><li>- [ ] </li></ul> |
+| 25 | [quello con la classifica insindacabile del 2020](https://db.euscitojoypad.it/backoffice/episodio/34/change/) | <ul><li>- [x] </li></ul> |
 | 26 | [quello con lo Spietato Torneo Infernale](https://db.euscitojoypad.it/backoffice/episodio/35/change/) | <ul><li>- [ ] </li></ul> |
 | 27 | [quello con la finanza videoludica e i manettini](https://db.euscitojoypad.it/backoffice/episodio/36/change/) | <ul><li>- [ ] </li></ul> |
 | 28 | [quello con i primi, timidi, annunci](https://db.euscitojoypad.it/backoffice/episodio/37/change/) | <ul><li>- [ ] </li></ul> |
