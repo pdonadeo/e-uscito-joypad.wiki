@@ -68,7 +68,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 28 | [quello con i primi, timidi, annunci](https://db.euscitojoypad.it/backoffice/episodio/37/change/) | <ul><li>- [ ] </li></ul> |
 | 29 | [quello con Bordone che scopre Warzone](https://db.euscitojoypad.it/backoffice/episodio/38/change/) | <ul><li>- [ ] </li></ul> |
 | 30 | [Quello con Returnal e i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/28/change/) | <ul><li>- [ ] </li></ul> |
-| 31 | [Quello con Resident Evil Village e i giochi di spavento](https://db.euscitojoypad.it/backoffice/episodio/26/change/) | <ul><li>- [ ] </li></ul> |
+| 31 | [Quello con Resident Evil Village e i giochi di spavento](https://db.euscitojoypad.it/backoffice/episodio/26/change/) | <ul><li>- [x] </li></ul> |
 | 32 | [Quello con Deathloop e gli E3 dei sogni infranti](https://db.euscitojoypad.it/backoffice/episodio/24/change/) | <ul><li>- [x] </li></ul> |
 | 33 | [Quello prima dell’E3](https://db.euscitojoypad.it/backoffice/episodio/22/change/) | <ul><li>- [x] </li></ul> |
 | 34 | [Quello con l’E3 (e Xbox che fa il bullo)](https://db.euscitojoypad.it/backoffice/episodio/20/change/) | <ul><li>- [x] </li></ul> |
