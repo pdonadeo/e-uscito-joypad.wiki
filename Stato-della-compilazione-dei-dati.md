@@ -63,11 +63,11 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | speciale | [quello con Nintendo e i grandi giocattolai](https://db.euscitojoypad.it/backoffice/episodio/12/change/) | <ul><li>- [x] </li></ul> |
 | 24 | [quello con Cyberpunk 2077 e i TGA](https://db.euscitojoypad.it/backoffice/episodio/33/change/) | <ul><li>- [x] </li></ul> |
 | 25 | [quello con la classifica insindacabile del 2020](https://db.euscitojoypad.it/backoffice/episodio/34/change/) | <ul><li>- [x] </li></ul> |
-| 26 | [quello con lo Spietato Torneo Infernale](https://db.euscitojoypad.it/backoffice/episodio/35/change/) | <ul><li>- [ ] </li></ul> |
+| 26 | [quello con lo Spietato Torneo Infernale](https://db.euscitojoypad.it/backoffice/episodio/35/change/) | <ul><li>- [x] </li></ul> |
 | 27 | [quello con la finanza videoludica e i manettini](https://db.euscitojoypad.it/backoffice/episodio/36/change/) | <ul><li>- [ ] </li></ul> |
 | 28 | [quello con i primi, timidi, annunci](https://db.euscitojoypad.it/backoffice/episodio/37/change/) | <ul><li>- [ ] </li></ul> |
 | 29 | [quello con Bordone che scopre Warzone](https://db.euscitojoypad.it/backoffice/episodio/38/change/) | <ul><li>- [ ] </li></ul> |
-| 30 | [Quello con Returnal e i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/28/change/) | <ul><li>- [ ] </li></ul> |
+| 30 | [Quello con Returnal e i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/28/change/) | <ul><li>- [x] </li></ul> |
 | 31 | [Quello con Resident Evil Village e i giochi di spavento](https://db.euscitojoypad.it/backoffice/episodio/26/change/) | <ul><li>- [x] </li></ul> |
 | 32 | [Quello con Deathloop e gli E3 dei sogni infranti](https://db.euscitojoypad.it/backoffice/episodio/24/change/) | <ul><li>- [x] </li></ul> |
 | 33 | [Quello prima dell’E3](https://db.euscitojoypad.it/backoffice/episodio/22/change/) | <ul><li>- [x] </li></ul> |
