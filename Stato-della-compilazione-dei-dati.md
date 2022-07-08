@@ -65,7 +65,7 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 25 | [quello con la classifica insindacabile del 2020](https://db.euscitojoypad.it/backoffice/episodio/34/change/) | <ul><li>- [x] </li></ul> |
 | 26 | [quello con lo Spietato Torneo Infernale](https://db.euscitojoypad.it/backoffice/episodio/35/change/) | <ul><li>- [x] </li></ul> |
 | 27 | [quello con la finanza videoludica e i manettini](https://db.euscitojoypad.it/backoffice/episodio/36/change/) | <ul><li>- [x] </li></ul> |
-| 28 | [quello con i primi, timidi, annunci](https://db.euscitojoypad.it/backoffice/episodio/37/change/) | <ul><li>- [ ] </li></ul> |
+| 28 | [quello con i primi, timidi, annunci](https://db.euscitojoypad.it/backoffice/episodio/37/change/) | <ul><li>- [x] </li></ul> |
 | 29 | [quello con Bordone che scopre Warzone](https://db.euscitojoypad.it/backoffice/episodio/38/change/) | <ul><li>- [x] </li></ul> |
 | 30 | [Quello con Returnal e i giochi mortaccini](https://db.euscitojoypad.it/backoffice/episodio/28/change/) | <ul><li>- [x] </li></ul> |
 | 31 | [Quello con Resident Evil Village e i giochi di spavento](https://db.euscitojoypad.it/backoffice/episodio/26/change/) | <ul><li>- [x] </li></ul> |
