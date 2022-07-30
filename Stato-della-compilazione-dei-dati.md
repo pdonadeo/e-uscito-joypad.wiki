@@ -90,3 +90,4 @@ In questa pagina viene raccolto lo stato di avanzamento della raccolta e compila
 | 50 | [Quello con lo Spietato Torneo Infernale](https://db.euscitojoypad.it/backoffice/episodio/86/change/) | <ul><li>- [x] </li></ul> |
 | 51 | [Quello con tutti i giochi di quello che non è stato l'E3](https://db.euscitojoypad.it/backoffice/episodio/87/change/) | <ul><li>- [x] </li></ul> |
 | 52 | [Quello con la gente che deve stare calma](https://db.euscitojoypad.it/backoffice/episodio/88/change/) | <ul><li>- [x] </li></ul> |
+| 53 | [Quello con Stray e i compiti per le vacanze](https://db.euscitojoypad.it/backoffice/episodio/89/change/) | <ul><li>- [x] </li></ul> |
